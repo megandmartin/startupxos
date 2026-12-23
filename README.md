@@ -83,4 +83,4 @@ GitHub issues are public. Leave out company information, passwords, recovery key
 
 ## Built by
 
-[Megan Martinsone](https://github.com/megandmartin), co-founder leading product and engineering. customers, pilots, go-to-market and operations. startupxOS continues the company-memory work of [SuperBrain](https://github.com/megandmartin/superbrain-downloads).
+[Megan Martinsone](https://github.com/megandmartin), founder, leading product and engineering. startupxOS continues the company-memory work of [SuperBrain](https://github.com/megandmartin/superbrain-downloads).
